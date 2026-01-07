@@ -1,2 +1,2 @@
 # coursera-Angular
-Cours Angular Cousera
+Cours Angular Coursera
